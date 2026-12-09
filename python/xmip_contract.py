@@ -12,8 +12,6 @@ What it claims: well-formedness is bytes (ADR-0042 decision 1). A Python
 contract with a real standard replaces ``validate`` and nothing else.
 """
 
-from __future__ import annotations
-
 
 def validate(descriptor: str, data: bytes) -> str:
     """Judge a whole stream against the bound descriptor.
